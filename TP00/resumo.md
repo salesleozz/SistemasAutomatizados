@@ -1,6 +1,6 @@
 # Fundamentos dos sistemas automatizados
 
-**Autor: Denner Ferreira · RA: 823127322**
+**Autor: Leonardo Sales - 82417341**
 
 ## 1. Sistemas automatizados e aplicações
 
