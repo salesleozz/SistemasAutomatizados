@@ -2,6 +2,8 @@
 
 Projeto da avaliação **A3 – Sistemas Automatizados** (Engenharia de Software, Universidade São Judas Tadeu, 2026/2, Prof. Robson Calvetti). Tema **6.2 – Estacionamento Inteligente**.
 
+Pitch Apresentação - https://drive.google.com/file/d/1AxfGeH_q5VLiQRaDcTBvK5J1TpIocNsG/view?usp=sharing
+
 O sistema faz o controle de acesso de um estacionamento com CLP, programado em linguagem **Ladder** no [PLC Simulator Online](https://app.plcsimulator.online). Ele:
 
 - controla a **entrada e a saída** de veículos com duas cancelas automáticas;
